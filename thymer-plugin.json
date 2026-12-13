@@ -10,5 +10,6 @@
     "js": "plugin.js"
   },
   "homepage": "https://github.com/han-rucan/thymer-plugin-send-to-page",
+  "screenshot": "send-to-page.png",
   "license": "MIT"
 }
