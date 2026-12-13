@@ -182,7 +182,7 @@ class Plugin extends AppPlugin {
 
 		this.ui.addCommandPaletteCommand({
 			label: 'Send to page…',
-			icon: 'send',
+			icon: 'file-arrow-right',
 			onSelected: () => void this.startSend(),
 		});
 		this.ui.addCommandPaletteCommand({
