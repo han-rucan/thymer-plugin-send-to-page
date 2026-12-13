@@ -1,6 +1,6 @@
 {
 	"ver": 1,
 	"name": "Send to page",
-	"icon": "ti-send",
+	"icon": "send",
 	"description": "Command Palette command to move the current line or the selected lines to the bottom of another page."
 }
