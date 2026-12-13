@@ -25,3 +25,7 @@ node --test
 ```
 
 They cover the pure logic (which selected lines to move, where the bottom of a page is, the destination list). Reading the selection depends on Thymer's DOM, because the SDK has no API for it: test it in the app.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
