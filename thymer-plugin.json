@@ -1,0 +1,13 @@
+{
+  "id": "han-rucan.send-to-page",
+  "name": "Send to page",
+  "author": "Antonio Ruccia",
+  "version": "1.0.0",
+  "type": "global",
+  "description": "Moves the current line or the selected lines (with their children) to the bottom of another page chosen from a searchable list.",
+  "files": {
+    "config": "plugin.json",
+    "js": "plugin.js"
+  },
+  "homepage": "https://github.com/han-rucan/thymer-plugin-send-to-page"
+}
